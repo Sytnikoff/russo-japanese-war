@@ -158,7 +158,8 @@
             return null;
         }
 
-        const map = L.map(el, { scrollWheelZoom: false });
+        // preferCanvas: метки и линии рисуются средствами Canvas API
+        const map = L.map(el, { scrollWheelZoom: false, preferCanvas: true });
         // убираем флаг из подписи Leaflet; ссылка на OpenStreetMap остаётся (требование лицензии)
         map.attributionControl.setPrefix('<a href="https://leafletjs.com" target="_blank" rel="noopener">Leaflet</a>');
         L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
