@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обратная связь — Русско-японская война</title>
+    <link rel="stylesheet" href="css/style.css">
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-mark" aria-hidden="true"></span>
+                <span class="logo-text">
+                    <strong>Русско-японская война</strong>
+                    <small>1904 — 1905</small>
+                </span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+                <ul>
+                    <li><a href="index.html">Главная</a></li>
+                    <li><a href="index.html#about">О войне</a></li>
+                    <li><a href="table.html">Хронология</a></li>
+                    <li><a href="index.html#battles">Сражения</a></li>
+                    <li><a href="index.html#heroes">Герои</a></li>
+                    <li><a href="index.html#map">Карта</a></li>
+                    <li><a href="index.html#sources">Источники</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="page-section">
+            <div class="container narrow">
+                <h1 class="page-title">Обратная связь</h1>
+
+                <p id="form-greeting" class="form-note" hidden></p>
+                <p id="form-status" class="form-note" role="status" hidden></p>
+
+                <form class="contact-form" action="#" method="post">
+                    <fieldset>
+                        <legend>Напишите нам</legend>
+
+                        <p class="form-field">
+                            <label for="name">Имя:</label>
+                            <input type="text" id="name" name="name" autocomplete="name" required>
+                        </p>
+
+                        <p class="form-field">
+                            <label for="email">Email:</label>
+                            <input type="email" id="email" name="email" autocomplete="email" required>
+                        </p>
+
+                        <p class="form-field">
+                            <label for="topic">Тема обращения:</label>
+                            <select id="topic" name="topic">
+                                <option value="otzyv">Отзыв о сайте</option>
+                                <option value="oshibka">Нашёл ошибку</option>
+                                <option value="vopros">Вопрос по истории</option>
+                            </select>
+                        </p>
+
+                        <p class="form-field">
+                            <label for="message">Сообщение:</label>
+                            <textarea id="message" name="message" rows="6" maxlength="500" minlength="10" required aria-describedby="msg-counter"></textarea>
+                            <small id="msg-counter" class="field-hint">0 / 500</small>
+                        </p>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn-primary">Отправить</button>
+                            <button type="button" id="clear-data" class="btn-ghost">Очистить сохранённые данные</button>
+                        </div>
+                    </fieldset>
+                </form>
+
+                <section id="history" class="history" aria-labelledby="history-title" hidden>
+                    <h2 id="history-title">Последние обращения</h2>
+                    <ul id="sent-list"></ul>
+                </section>
+
+                <p class="back-link"><a href="index.html" class="link-more">← На главную</a></p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="logo footer-logo">
+                <span class="logo-mark" aria-hidden="true"></span>
+                <span class="logo-text">
+                    <strong>Русско-японская война</strong>
+                    <small>1904 — 1905</small>
+                </span>
+            </a>
+            <nav class="footer-nav" aria-label="Дополнительная навигация">
+                <ul>
+                    <li><a href="#">О проекте</a></li>
+                    <li><a href="form.html">Контакты</a></li>
+                    <li><a href="#">Политика конфиденциальности</a></li>
+                </ul>
+            </nav>
+            <div class="footer-social">
+                <a href="#" aria-label="VK">VK</a>
+                <a href="#" aria-label="Telegram">TG</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

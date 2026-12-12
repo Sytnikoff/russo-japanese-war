@@ -1,0 +1,468 @@
+/* ============ ПЕРЕМЕННЫЕ ============ */
+:root {
+    --bg:        #1a0f08;
+    --bg-section:#241710;
+    --bg-card:   #2f1e14;
+    --bg-hero:   #2a1a10;
+    --bg-footer: #0f0805;
+    --gold:      #c9a961;
+    --cream:     #e8d5b0;
+    --cream-soft:#c9ad88;
+    --muted:     #a88963;
+    --border:    #3f2817;
+    --border-hi: #4a2f1c;
+}
+
+/* ============ СБРОС ============ */
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+    font-family: 'Segoe UI', Roboto, Arial, sans-serif;
+    color: var(--cream);
+    background: var(--bg);
+    line-height: 1.5;
+}
+
+a { color: inherit; text-decoration: none; }
+img { max-width: 100%; display: block; }
+ul { list-style: none; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 24px; }
+.container.narrow { max-width: 720px; }
+
+/* ============ ШАПКА ============ */
+.site-header {
+    background: var(--bg-section);
+    border-bottom: 1px solid var(--border);
+    position: sticky; top: 0; z-index: 100;
+}
+
+.header-inner {
+    display: flex; align-items: center; justify-content: space-between;
+    height: 72px;
+}
+
+.logo { display: flex; align-items: center; gap: 12px; }
+.logo-mark { width: 36px; height: 36px; background: var(--gold); }
+.logo-text strong { display: block; font-size: 14px; font-weight: 700; color: var(--cream); }
+.logo-text small  { font-size: 11px; color: var(--muted); }
+
+.main-nav ul { display: flex; gap: 28px; }
+.main-nav a {
+    font-size: 14px; color: var(--cream-soft);
+    padding-bottom: 4px;
+    border-bottom: 2px solid transparent;
+    transition: 0.2s;
+}
+.main-nav a:hover, .main-nav a.active {
+    border-bottom-color: var(--gold);
+    color: var(--cream);
+}
+
+.header-icons { display: flex; gap: 12px; }
+.icon-btn {
+    background: transparent; border: none;
+    font-size: 18px; cursor: pointer;
+    color: var(--cream);
+}
+
+/* ============ ГЛАВНЫЙ ЭКРАН ============ */
+.hero { background: var(--bg-hero); padding: 60px 0; }
+.hero-inner {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 60px; align-items: center;
+}
+.hero-line {
+    display: block; width: 40px; height: 2px;
+    background: var(--gold); margin-bottom: 24px;
+}
+.hero-text h1 {
+    font-size: 48px; line-height: 1.1;
+    margin-bottom: 24px; font-weight: 800;
+    color: var(--cream);
+}
+.hero-text p {
+    font-size: 16px; color: var(--cream-soft);
+    margin-bottom: 32px; max-width: 460px;
+}
+.hero-image img {
+    width: 100%; height: 340px; object-fit: cover;
+    background: var(--border);
+    border: 1px solid var(--border-hi);
+}
+
+/* ============ КНОПКА ============ */
+.btn-primary {
+    display: inline-block;
+    background: var(--gold);
+    color: var(--bg);
+    padding: 14px 28px;
+    font-size: 14px; font-weight: 700;
+    border: none; cursor: pointer;
+    transition: background 0.2s;
+}
+.btn-primary:hover { background: var(--cream); }
+.btn-primary span { margin-left: 8px; }
+
+/* ============ ССЫЛКА «ПОДРОБНЕЕ» ============ */
+.link-more {
+    display: inline-block;
+    font-size: 14px; color: var(--gold);
+    font-weight: 500; margin-top: 12px;
+}
+.link-more span { margin-left: 6px; }
+.link-more:hover { text-decoration: underline; color: var(--cream); }
+
+/* ============ О ВОЙНЕ ============ */
+.about { padding: 60px 0; background: var(--bg); }
+.about-inner {
+    display: grid; grid-template-columns: 1fr 1.2fr 0.9fr;
+    gap: 40px; align-items: flex-start;
+}
+.about-image img {
+    width: 100%; height: 240px; object-fit: cover;
+    background: var(--border);
+    border: 1px solid var(--border-hi);
+}
+.about-text h2 {
+    font-size: 28px; margin-bottom: 16px;
+    font-weight: 800; color: var(--cream);
+}
+.about-text p { color: var(--cream-soft); margin-bottom: 12px; font-size: 15px; }
+
+.about-facts {
+    background: var(--bg-section);
+    padding: 24px;
+    border: 1px solid var(--border);
+}
+.about-facts li { display: flex; gap: 12px; margin-bottom: 18px; }
+.about-facts li:last-child { margin-bottom: 0; }
+.fact-icon { font-size: 20px; color: var(--gold); }
+.about-facts strong { display: block; font-size: 14px; margin-bottom: 2px; color: var(--cream); }
+.about-facts p { font-size: 13px; color: var(--muted); }
+
+/* ============ ЗАГОЛОВКИ СЕКЦИЙ ============ */
+.timeline-section h2,
+.column h2,
+.page-title {
+    font-weight: 800;
+    color: var(--cream);
+}
+
+/* ============ ХРОНОЛОГИЯ ============ */
+.timeline-section { background: var(--bg-section); padding: 60px 0; }
+.timeline-section h2 { font-size: 26px; margin-bottom: 40px; }
+
+.timeline {
+    position: relative;
+    display: grid; grid-template-columns: repeat(5, 1fr);
+    gap: 20px; padding-top: 20px;
+}
+.timeline-line {
+    position: absolute; top: 34px; left: 0; right: 0;
+    height: 2px; background: var(--border-hi);
+}
+.timeline-item { position: relative; }
+.timeline-item .dot {
+    display: block; width: 14px; height: 14px;
+    border-radius: 50%; background: var(--gold);
+    margin-bottom: 20px; position: relative; z-index: 1;
+}
+.timeline-item strong {
+    display: block; font-size: 18px;
+    font-weight: 800; margin-bottom: 4px;
+    color: var(--cream);
+}
+.timeline-item p { font-size: 14px; color: var(--cream-soft); margin-bottom: 2px; }
+.timeline-item small { font-size: 12px; color: var(--muted); }
+.timeline-link { margin-top: 40px; }
+
+/* ============ СЕКЦИИ В ДВЕ КОЛОНКИ ============ */
+.two-columns { padding: 60px 0; background: var(--bg); }
+.two-columns.map-archive {
+    background: var(--bg-section);
+    border-top: 1px solid var(--border);
+}
+.columns-inner {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 48px;
+}
+.column h2 { font-size: 22px; margin-bottom: 24px; }
+.column-header {
+    display: flex; justify-content: space-between;
+    align-items: baseline; margin-bottom: 24px;
+}
+.column-header h2 { margin-bottom: 0; }
+
+/* ============ КАРТОЧКИ ============ */
+.cards {
+    display: grid; grid-template-columns: repeat(4, 1fr);
+    gap: 16px;
+}
+.card, .hero-card {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    display: flex; flex-direction: column;
+    padding: 0 0 16px 0;
+}
+.card img {
+    width: 100%; height: 100px; object-fit: cover;
+    background: var(--border); margin-bottom: 12px;
+}
+.card h3 {
+    font-size: 13px; font-weight: 700;
+    padding: 0 12px; margin-bottom: 4px;
+    color: var(--cream);
+}
+.card-sub {
+    font-size: 12px; color: var(--muted);
+    padding: 0 12px;
+}
+.card .link-more {
+    padding: 0 12px; font-size: 12px;
+    margin-top: auto;
+}
+
+/* Карточки героев */
+.hero-card {
+    padding: 16px 8px;
+    text-align: center; align-items: center;
+}
+.hero-avatar {
+    width: 72px; height: 72px;
+    border-radius: 50%;
+    background: var(--border);
+    border: 2px solid var(--border-hi);
+    overflow: hidden;
+    margin-bottom: 12px;
+    display: flex; align-items: center; justify-content: center;
+}
+.hero-avatar img { width: 100%; height: 100%; object-fit: cover; border-radius: 50%; }
+.hero-card h3 { padding: 0; text-align: center; color: var(--cream); }
+.hero-card .card-sub { padding: 0; text-align: center; color: var(--muted); }
+.heroes-cards { margin-bottom: 20px; }
+
+/* ============ СТРАНИЦЫ ============ */
+.page-section {
+    padding: 60px 0;
+    background: var(--bg);
+    min-height: 60vh;
+}
+.page-title { font-size: 36px; margin-bottom: 32px; }
+
+/* ============ ТАБЛИЦА ============ */
+.history-table {
+    width: 100%; border-collapse: collapse;
+    background: var(--bg-section);
+    font-size: 14px;
+}
+.history-table caption {
+    text-align: left; font-size: 16px;
+    font-weight: 700; padding-bottom: 12px;
+    color: var(--cream);
+}
+.history-table th,
+.history-table td {
+    border: 1px solid var(--border);
+    padding: 12px 16px;
+    text-align: left;
+    color: var(--cream);
+}
+.history-table thead th {
+    background: var(--bg-card);
+    font-weight: 700;
+    color: var(--gold);
+}
+.history-table tbody tr:nth-child(even) { background: var(--bg-hero); }
+.history-table tbody tr:hover { background: var(--bg-card); }
+
+.back-link { margin-top: 32px; }
+
+/* ============ ФОРМА ============ */
+.contact-form {
+    background: var(--bg-section);
+    padding: 32px;
+    border: 1px solid var(--border);
+}
+.form-field { margin-bottom: 18px; }
+.form-field label {
+    display: block; font-size: 14px;
+    font-weight: 600; margin-bottom: 6px;
+    color: var(--cream);
+}
+.form-field input,
+.form-field select,
+.form-field textarea {
+    width: 100%;
+    padding: 10px 12px;
+    font-size: 14px;
+    font-family: inherit;
+    border: 1px solid var(--border-hi);
+    background: var(--bg);
+    color: var(--cream);
+    outline: none;
+}
+.form-field input:focus,
+.form-field select:focus,
+.form-field textarea:focus {
+    border-color: var(--gold);
+    background: var(--bg-section);
+}
+.form-field textarea { resize: vertical; }
+
+/* ============ ПОДВАЛ ============ */
+.site-footer {
+    background: var(--bg-footer);
+    color: var(--cream-soft);
+    padding: 32px 0;
+    border-top: 1px solid var(--border);
+}
+.footer-inner {
+    display: flex; align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap; gap: 24px;
+}
+.footer-logo .logo-mark { background: var(--gold); }
+.footer-logo .logo-text strong,
+.footer-logo .logo-text small { color: var(--cream); }
+
+.footer-nav ul { display: flex; gap: 24px; }
+.footer-nav a { font-size: 13px; color: var(--gold); }
+.footer-nav a:hover { color: var(--cream); }
+
+.footer-social { display: flex; gap: 12px; }
+.footer-social a {
+    display: inline-flex; align-items: center; justify-content: center;
+    width: 32px; height: 32px;
+    border-radius: 50%;
+    background: var(--bg-section);
+    color: var(--gold);
+    border: 1px solid var(--border);
+    font-size: 11px; font-weight: 700;
+}
+.footer-social a:hover { background: var(--border-hi); color: var(--cream); }
+
+/* ============ СЕКЦИЯ МЕДИА (видео + аудио) ============ */
+.media-section {
+    padding: 60px 0;
+    background: var(--bg-section);
+    border-top: 1px solid var(--border);
+}
+
+.media-section h2 {
+    font-size: 26px;
+    font-weight: 800;
+    color: var(--cream);
+    margin-bottom: 32px;
+    position: relative;
+    padding-bottom: 16px;
+}
+
+.media-section h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 2px;
+    background: var(--gold);
+    margin-top: 12px;
+}
+
+/* ============ БЛОКИ МЕДИА ============ */
+.media-block {
+    background: var(--bg-card);
+    border: 1px solid var(--border);
+    border-left: 3px solid var(--gold);
+    padding: 24px;
+    margin-bottom: 24px;
+}
+
+.media-block:last-child {
+    margin-bottom: 0;
+}
+
+.media-block h3 {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--gold);
+    margin-bottom: 6px;
+    letter-spacing: 0.3px;
+}
+
+.media-block p {
+    font-size: 14px;
+    color: var(--muted);
+    margin-bottom: 18px;
+    line-height: 1.5;
+    max-width: 720px;
+}
+
+/* ============ ВИДЕО — большое ============ */
+.media-video {
+    padding: 32px;
+}
+
+.media-video .video-wrapper {
+    display: block;
+    width: 100%;
+    /* ↓ тень теперь на ОБЁРТКЕ, а не на video — это безопасно */
+    box-shadow: 0 8px 40px rgba(0, 0, 0, 0.5);
+}
+
+.media-video .video-wrapper video,
+.media-video .video-wrapper iframe {
+    display: block;
+    width: 100%;
+    aspect-ratio: 16 / 9;
+    background: #000;
+    border: 1px solid var(--border-hi);
+    object-fit: contain;
+    /* ❌ box-shadow УДАЛЁН */
+}
+
+/* ============ АУДИО — компактное ============ */
+.media-audio {
+    padding: 20px 24px;
+}
+
+.media-audio audio {
+    width: 100%;
+    height: 42px;
+    display: block;
+    outline: none;
+    background: var(--bg);
+    border: 1px solid var(--border-hi);
+}
+
+/* ============ Стилизация встроенных плееров ============ */
+.media-block audio::-webkit-media-controls-panel,
+.media-video video::-webkit-media-controls-panel {
+    background: var(--bg-section);
+}
+
+.media-block audio::-webkit-media-controls-current-time-display,
+.media-block audio::-webkit-media-controls-time-remaining-display {
+    color: var(--cream);
+}
+
+/* ============ АДАПТИВНОСТЬ ============ */
+@media (max-width: 720px) {
+    .media-section {
+        padding: 40px 0;
+    }
+
+    .media-video {
+        padding: 20px;
+    }
+
+    .media-audio {
+        padding: 16px 20px;
+    }
+
+    .media-block h3 {
+        font-size: 15px;
+    }
+
+    .media-block p {
+        font-size: 13px;
+    }
+}

@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Русско-японская война 1904–1905</title>
+    <link rel="stylesheet" href="lib/leaflet/leaflet.css">
+    <link rel="stylesheet" href="css/style.css">
+    <script src="lib/leaflet/leaflet.js" defer></script>
+    <script src="js/main.js" defer></script>
+</head>
+<body>
+
+    <!-- ===== ШАПКА ===== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-mark" aria-hidden="true"></span>
+                <span class="logo-text">
+                    <strong>Русско-японская война</strong>
+                    <small>1904 — 1905</small>
+                </span>
+            </a>
+
+            <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="main-nav" aria-label="Открыть меню">
+                <span></span><span></span><span></span>
+            </button>
+
+            <nav class="main-nav" id="main-nav" aria-label="Основная навигация">
+                <ul>
+                    <li><a href="index.html" class="active">Главная</a></li>
+                    <li><a href="#about">О войне</a></li>
+                    <li><a href="table.html">Хронология</a></li>
+                    <li><a href="#battles">Сражения</a></li>
+                    <li><a href="#heroes">Герои</a></li>
+                    <li><a href="#map">Карта</a></li>
+                    <li><a href="#sources">Источники</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== ГЛАВНЫЙ ЭКРАН ===== -->
+        <section class="hero" aria-labelledby="hero-title">
+            <div class="container hero-inner">
+                <div class="hero-text">
+                    <span class="hero-line" aria-hidden="true"></span>
+                    <h1 id="hero-title">Русско-японская война 1904–1905</h1>
+                    <p>Война между Российской империей и Японией за влияние
+                       в Восточной Азии, изменившая ход мировой истории.</p>
+                    <a href="#about" class="btn-primary">Узнать больше <span aria-hidden="true">→</span></a>
+                </div>
+                <figure class="hero-image">
+                    <img src="images/hero.jpg" alt="Русско-японская война">
+                </figure>
+            </div>
+        </section>
+
+        <!-- ===== О ВОЙНЕ ===== -->
+        <section id="about" class="about" aria-labelledby="about-title">
+            <div class="container about-inner">
+                <figure class="about-image">
+                    <img src="images/about.jpg" alt="О войне">
+                </figure>
+
+                <div class="about-text">
+                    <h2 id="about-title">О войне</h2>
+                    <p>Русско-японская война 1904–1905 годов — война между
+                       Российской империей и Японией за контроль над
+                       Маньчжурией и Кореей. Стала одной из первых войн
+                       XX века, в которой широко применялись новые виды
+                       оружия и современные военные технологии.</p>
+                    <p>Основные боевые действия развернулись на Дальнем
+                       Востоке, в Маньчжурии и в акватории Японского моря.</p>
+                    <a href="#" class="link-more">Подробнее <span aria-hidden="true">→</span></a>
+                </div>
+
+                <aside class="about-facts" aria-label="Краткие факты">
+                    <ul>
+                        <li>
+                            <div>
+                                <strong>Даты</strong>
+                                <p><time datetime="1904-02-08">8 февраля 1904</time> — <time datetime="1905-09-05">5 сентября 1905</time></p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <strong>Место</strong>
+                                <p>Дальний Восток, Маньчжурия, Корея, Япония</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <strong>Участники</strong>
+                                <p>Россия, Япония</p>
+                            </div>
+                        </li>
+                        <li>
+                            <div>
+                                <strong>Итог</strong>
+                                <p>Поражение России</p>
+                            </div>
+                        </li>
+                    </ul>
+                </aside>
+            </div>
+        </section>
+
+        <!-- ===== ХРОНОЛОГИЯ ===== -->
+        <section id="timeline" class="timeline-section" aria-labelledby="timeline-title">
+            <div class="container">
+                <h2 id="timeline-title">Хронология событий</h2>
+
+                <ol class="timeline">
+                    <li class="timeline-item">
+                        <span class="dot" aria-hidden="true"></span>
+                        <time datetime="1904-02">1904</time>
+                        <p>Начало войны</p>
+                        <small>Нападение Японии на Порт-Артур</small>
+                    </li>
+
+                    <li class="timeline-item">
+                        <span class="dot" aria-hidden="true"></span>
+                        <time datetime="1904">1904</time>
+                        <p>Оборона Порт-Артура</p>
+                        <small>(февраль–декабрь)</small>
+                    </li>
+
+                    <li class="timeline-item">
+                        <span class="dot" aria-hidden="true"></span>
+                        <time datetime="1905-01">1905</time>
+                        <p>Падение Порт-Артура</p>
+                        <small>(январь)</small>
+                    </li>
+
+                    <li class="timeline-item">
+                        <span class="dot" aria-hidden="true"></span>
+                        <time datetime="1905-05">1905</time>
+                        <p>Цусимское сражение</p>
+                        <small>(май)</small>
+                    </li>
+
+                    <li class="timeline-item">
+                        <span class="dot" aria-hidden="true"></span>
+                        <time datetime="1905-09">1905</time>
+                        <p>Портсмутский мир</p>
+                        <small>(сентябрь)</small>
+                    </li>
+                </ol>
+
+                <p class="timeline-link"><a href="table.html" class="link-more">Полная хронология <span aria-hidden="true">→</span></a></p>
+            </div>
+        </section>
+
+        <!-- ===== СРАЖЕНИЯ И ГЕРОИ ===== -->
+        <section class="two-columns">
+            <div class="container columns-inner">
+
+                <!-- Сражения -->
+                <div id="battles" class="column">
+                    <h2>Ключевые сражения</h2>
+
+                    <div class="filter-field">
+                        <label for="battle-filter" class="visually-hidden">Поиск по сражениям</label>
+                        <input type="search" id="battle-filter" placeholder="Поиск по сражениям…" autocomplete="off">
+                    </div>
+
+                    <div class="cards">
+                        <article class="card">
+                            <img src="images/port_artur.jpg" alt="Оборона Порт-Артура">
+                            <h3>Оборона Порт-Артура</h3>
+                            <p class="card-sub">(1904–1905)</p>
+                            <a href="#" class="link-more">Подробнее <span aria-hidden="true">→</span></a>
+                        </article>
+
+                        <article class="card">
+                            <img src="images/mukden.jpg" alt="Битва при Мукдене">
+                            <h3>Битва при Мукдене</h3>
+                            <p class="card-sub">(1905)</p>
+                            <a href="#" class="link-more">Подробнее <span aria-hidden="true">→</span></a>
+                        </article>
+
+                        <article class="card">
+                            <img src="images/tsushima.jpg" alt="Цусимское сражение">
+                            <h3>Цусимское сражение</h3>
+                            <p class="card-sub">(1905)</p>
+                            <a href="#" class="link-more">Подробнее <span aria-hidden="true">→</span></a>
+                        </article>
+
+                        <article class="card">
+                            <img src="images/liaoyang.jpg" alt="Сражение при Ляояне">
+                            <h3>Сражение при Ляояне</h3>
+                            <p class="card-sub">(1904)</p>
+                            <a href="#" class="link-more">Подробнее <span aria-hidden="true">→</span></a>
+                        </article>
+                    </div>
+                    <p id="battle-empty" class="empty-note" hidden>Ничего не найдено.</p>
+                </div>
+
+                <!-- Герои -->
+                <div id="heroes" class="column">
+                    <h2>Герои и личности</h2>
+                    <div class="cards heroes-cards">
+                        <article class="card hero-card">
+                            <div class="hero-avatar">
+                                <img src="images/nikolay2.jpg" alt="Николай II">
+                            </div>
+                            <h3>Николай II</h3>
+                            <p class="card-sub">Император<br>Российской империи</p>
+                        </article>
+
+                        <article class="card hero-card">
+                            <div class="hero-avatar">
+                                <img src="images/makarov.jpg" alt="С. О. Макаров">
+                            </div>
+                            <h3>С. О. Макаров</h3>
+                            <p class="card-sub">Адмирал</p>
+                        </article>
+
+                        <article class="card hero-card">
+                            <div class="hero-avatar">
+                                <img src="images/togo.jpg" alt="Х. Того">
+                            </div>
+                            <h3>Х. Того</h3>
+                            <p class="card-sub">Адмирал</p>
+                        </article>
+
+                        <article class="card hero-card">
+                            <div class="hero-avatar">
+                                <img src="images/kuropatkin.jpg" alt="А. Н. Куропаткин">
+                            </div>
+                            <h3>А. Н. Куропаткин</h3>
+                            <p class="card-sub">Генерал</p>
+                        </article>
+                    </div>
+                    <a href="#" class="link-more">Все герои <span aria-hidden="true">→</span></a>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- ===== КАРТА ===== -->
+        <section id="map" class="map-section" aria-labelledby="map-title">
+            <div class="container">
+                <h2 id="map-title">Карта событий</h2>
+                <p class="section-lead">Нажмите на метку, чтобы узнать подробности о месте.</p>
+
+                <div id="war-map" class="war-map" role="region" aria-label="Карта ключевых мест войны"></div>
+
+                <div class="map-tools">
+                    <button type="button" id="locate-btn" class="btn-primary">Расстояние от меня до Порт-Артура</button>
+                    <p id="geo-result" class="geo-result" role="status"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== МЕДИА ===== -->
+        <section id="sources" class="media-section" aria-labelledby="media-title">
+            <div class="container">
+                <h2 id="media-title">Медиа о войне</h2>
+
+                <!-- ВИДЕО -->
+                <article class="media-block media-video">
+                    <h3>Батарея № 15 Электрического утёса</h3>
+                    <p>Один из самых ярких эпизодов обороны Порт-Артура в Русско-японскую войну (1904–1905 гг.).</p>
+                    <figure class="video-wrapper">
+                        <video
+                            id="native-video"
+                            controls
+                            preload="metadata"
+                            poster="images/render_photo.jpg"
+                            playsinline>
+                            <source src="video/render_video.mp4" type="video/mp4">
+                            Ваш браузер не поддерживает видео.
+                            <a href="video/render_video.mp4">Скачать видео</a>.
+                        </video>
+                        <figcaption class="visually-hidden">Трёхмерная реконструкция батареи № 15 Электрического утёса</figcaption>
+                    </figure>
+
+                    <div class="media-controls" role="group" aria-label="Управление видео">
+                        <button type="button" class="btn-ghost" data-action="toggle">▶ Пуск</button>
+                        <button type="button" class="btn-ghost" data-action="seek" data-step="-5">−5 с</button>
+                        <button type="button" class="btn-ghost" data-action="seek" data-step="5">+5 с</button>
+                        <button type="button" class="btn-ghost" data-action="speed">Скорость 1×</button>
+                        <span class="media-time" aria-hidden="true">0:00 / 0:00</span>
+                    </div>
+                </article>
+
+                <!-- АУДИО -->
+                <article class="media-block media-audio">
+                    <h3>Вальс «На сопках Маньчжурии»</h3>
+                    <p>Музыка И. А. Шатрова, написанная в память о погибших
+                    в Русско-японской войне.</p>
+                    <audio controls preload="metadata">
+                        <source src="audio/na_sopkah_manchzhurii.mp3" type="audio/mpeg">
+                        Ваш браузер не поддерживает элемент audio.
+                    </audio>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== ПОДВАЛ ===== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <a href="index.html" class="logo footer-logo">
+                <span class="logo-mark" aria-hidden="true"></span>
+                <span class="logo-text">
+                    <strong>Русско-японская война</strong>
+                    <small>1904 — 1905</small>
+                </span>
+            </a>
+
+            <nav class="footer-nav" aria-label="Дополнительная навигация">
+                <ul>
+                    <li><a href="#">О проекте</a></li>
+                    <li><a href="form.html">Контакты</a></li>
+                </ul>
+            </nav>
+
+            <div class="footer-social">
+                <a href="#" aria-label="VK">VK</a>
+                <a href="#" aria-label="Telegram">TG</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
